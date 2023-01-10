@@ -1,0 +1,15 @@
+
+## Course information
+
+* [[Instructor and TA]]
+* [[Office Hours]]
+* [[Learning Objectives]]
+* [[Texts]]
+* [[Syllabus]]
+* [[Grading]]
+* [[Expectations and Policies]]
+
+## Workbook
+
+[Bio 723 Workbook](https://bio723-class.github.io/Bio723-book/index.html)
+
