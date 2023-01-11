@@ -1,5 +1,5 @@
 
-## Assignments
+## Tasks
 
 
 1. Install the latest versions of R and RStudio on your computer. 
@@ -15,3 +15,11 @@
 3. Read Chapter 1 of [R for Data Science](https://r4ds.hadley.nz/intro.html)
 
 
+
+## Required background
+ 
+Bio 723 assumes you've got a working familiarity with basic statistical concepts (e.g. what would typically be covered in an intro biostats course).  This includes familiarity with standard measures of location (mean, median), spread (variation, standard deviation), and association (covariance, correlation) as well as working familiarity with the "standard toolbox" of statistical methods commonly employed in biological studies (t-tests, ANOVA, linear regression, Chi-squared tests, etc).  
+
+If your stats skills are rusty, a nice resource to review is a series of columns published in Nature Methods, entitled "Points of Significance". These points of significance columns review key statistical concepts, with the "working biologist" in mind.
+
+   https://www.nature.com/collections/qghhqm/pointsofsignificance
