@@ -13,3 +13,6 @@
 
 [Bio 723 Workbook](https://bio723-class.github.io/Bio723-book/index.html)
 
+## Lecture Notes
+
+* [[Lecture 0: Prior to the first class session]]
