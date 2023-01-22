@@ -16,3 +16,4 @@
 ## Lecture Notes
 
 * [[Lecture 0: Prior to the first class session]]
+* [[Lecture 01: Visualizing data with ggplot2 (COVID Special)]]
