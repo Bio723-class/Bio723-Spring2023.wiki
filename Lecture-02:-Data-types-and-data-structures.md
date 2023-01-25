@@ -16,10 +16,15 @@
 - [Intro to Bio 723](https://github.com/Bio723-class/Bio723-Spring2023/blob/main/slides/Intro-to-Course.pdf)
 - [Intro to dplyr](https://github.com/Bio723-class/Bio723-Spring2023/blob/main/slides/slides-dplyr.pdf)
 
-
 # Readings
 
 * Read and work through the examples in the Bio 723 Workbook:
   * ["Data Structures"](https://bio723-class.github.io/Bio723-book/data-structures.html) 
   * ["Introduction to dplyr"](https://bio723-class.github.io/Bio723-book/introduction-to-dplyr.html)
+
+
+## Assignment
+
+* [Assignment 01](https://bio723-class.github.io/Bio723-Spring2023/assignment-01.html)
+
 
