@@ -33,11 +33,11 @@
 
 # Readings and Exercises
 
-* Bio 723 Workbook:
-  * ["Data wrangling"](https://bio723-class.github.io/Bio723-book/data-wrangling.html) 
-
 * R for Data Science:
   * ["Data tidying"](https://r4ds.hadley.nz/data-tidy.html)
+
+* Bio 723 Workbook:
+  * ["Data wrangling"](https://bio723-class.github.io/Bio723-book/data-wrangling.html) 
 
 
 ## Assignment
