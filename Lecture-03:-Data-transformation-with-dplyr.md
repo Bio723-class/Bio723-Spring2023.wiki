@@ -23,7 +23,7 @@
 
 * Asking for help and writing "Minimum Working Examples" (MWEs)
   - Try and boil your problem down to the smallest amount of code that produces the problem at hand. This is called a "Minimum Working Example" or a ["Minimal Reproducible Example"](https://stackoverflow.com/help/minimal-reproducible-example)
-  - Isolate the problem
+  - Isolate the problem (Divide and conquer)
   - Provide your source code
   - Screenshots are usually less helpful but when you need to produce them learn how to take a screenshot directly on your computer of a specific window or region of your screen 
     - [Take a screenshot on your Mac](https://support.apple.com/en-us/HT201361)
