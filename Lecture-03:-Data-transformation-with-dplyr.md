@@ -18,7 +18,7 @@
   - Look for syntax errors
   - Look for mis-spellings
   - Re-read help pages
-  - When working from code examples, look for "Number 1" (1) vs "Letter L" (l) and "Number 0" vs "Letter O"
+  - When working from code examples, look for possible errors involving "Number 1" (1) vs "Letter L" (l) and "Number 0" vs "Letter O"
   - Save your notebook, restart your R session, and knit the document to check for code order issues
 
 * Asking for help and writing "Minimum Working Examples" (MWEs)
@@ -26,6 +26,8 @@
   - Isolate the problem
   - Provide your source code
   - Screenshots are usually less helpful but when you need to produce them learn how to take a screenshot directly on your computer of a specific window or region of your screen 
+    - [Take a screenshot on your Mac](https://support.apple.com/en-us/HT201361)
+    - [Windows: Using Snipping Tool to capture screenshots](https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b)
 
 ## Slides
 
