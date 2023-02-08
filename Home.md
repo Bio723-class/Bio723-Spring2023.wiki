@@ -19,3 +19,4 @@
 * [[Lecture 01: Visualizing data with ggplot2 (COVID Special)]]
 * [[Lecture 02: Data types and data structures]]
 * [[Lecture 03: Data transformation with dplyr]]
+* [[Lecture 04: Data wrangling]]
