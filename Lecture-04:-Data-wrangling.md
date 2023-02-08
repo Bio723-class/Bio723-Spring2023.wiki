@@ -12,7 +12,7 @@
 
 ## Slides
 
-* [Data wrangling overview](https://github.com/Bio723-class/Bio723-Spring2018/raw/master/slides/slides-data-wrangling.pdf)
+* [Data wrangling overview](https://github.com/Bio723-class/Bio723-Spring2023/raw/main/slides/slides-data-wrangling.pdf)
 
 ## Data for in-class hands-on work
 
