@@ -28,6 +28,7 @@
 ### Template notebook
 
 * [data-wrangling-template.Rmd](https://raw.githubusercontent.com/Bio723-class/Bio723-Spring2023/main/hands-on/data-wrangling-template.Rmd)
+  * post-class: See the annotated hands-on [here](https://github.com/Bio723-class/Bio723-Spring2023/blob/main/hands-on/data-wrangling-handson-annotated.Rmd)
 
 
 # Readings and Exercises
