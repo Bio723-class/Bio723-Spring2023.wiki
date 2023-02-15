@@ -20,3 +20,4 @@
 * [[Lecture 02: Data types and data structures]]
 * [[Lecture 03: Data transformation with dplyr]]
 * [[Lecture 04: Data wrangling]]
+* [[Lecture 05: Advanced ggplot]]
