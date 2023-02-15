@@ -10,7 +10,7 @@
 * Brief introduction to Visual Studio Code and why a good text editor can be a vital tool for data wrangling
   * File encodings
   * Viewing invisible characters
-  * Loo
+  * Looking at your raw data
   
 
 ## Slides
