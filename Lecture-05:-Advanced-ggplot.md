@@ -10,6 +10,11 @@
 * [patchwork](https://patchwork.data-imaginist.com/index.html) -- a library for complex multi-plot layouts
 * [magick](https://docs.ropensci.org/magick/) -- a library for working with images
 
+## Slides
+
+* [Introduction to ggplot2](https://github.com/Bio723-class/Bio723-Spring2023/raw/main/slides/ggplot-intro-slides.pdf)
+
+
 ## Hands-on 
 
 ### Data
