@@ -21,3 +21,4 @@
 * [[Lecture 03: Data transformation with dplyr]]
 * [[Lecture 04: Data wrangling]]
 * [[Lecture 05: Advanced ggplot]]
+* [[Lecture 06: Introduction to vectors]]
