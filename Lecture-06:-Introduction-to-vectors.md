@@ -9,7 +9,7 @@
 
 ## Slides
 
-* [Data as vectors](https://github.com/Bio723-class/Bio723-Spring2023/raw/master/slides/intro-vectors/slides-intro-vectors.pdf)
+* [Data as vectors](https://github.com/Bio723-class/Bio723-Spring2023/raw/main/slides/intro-vectors/slides-intro-vectors.pdf)
 
 ## In class activities
 
