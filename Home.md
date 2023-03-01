@@ -22,3 +22,4 @@
 * [[Lecture 04: Data wrangling]]
 * [[Lecture 05: Advanced ggplot]]
 * [[Lecture 06: Introduction to vectors]]
+* [[Lecture 07: Introduction to bivariate regression and matrices]]
