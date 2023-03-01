@@ -9,7 +9,7 @@
 
 ## Slides
 
-* [Bivariate regression and introduction to matrices](https://github.com/Bio723-class/Bio723-Spring2023/raw/main/slides/intro-vectors/slides-regression-matrices.pdf)
+* [Bivariate regression and introduction to matrices](https://github.com/Bio723-class/Bio723-Spring2023/raw/main/slides/slides-regression-matrices.pdf)
 
 ## In class activities
 
