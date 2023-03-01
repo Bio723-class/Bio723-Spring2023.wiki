@@ -27,5 +27,5 @@
 
 ## Assignment
 
-* [Assignment 05](https://bio723-class.github.io/Bio723-Spring2023/assignment-05.html)
+* [Assignment 06](https://bio723-class.github.io/Bio723-Spring2023/assignment-06.html)
 
