@@ -12,7 +12,7 @@
 ## In class activities
 
 
-* [Bio 723 Course Notes: Multiple regression](https://bio723-class.github.io/Bio723-book/multiple-regression.html)
+* [Bio 723 Course Notes: Fitting regression models in R](https://bio723-class.github.io/Bio723-book/linear-regression-models-ii.html)
 
 
 ## Readings and Videos
