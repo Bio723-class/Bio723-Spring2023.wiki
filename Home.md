@@ -24,3 +24,4 @@
 * [[Lecture 06: Introduction to vectors]]
 * [[Lecture 07: Introduction to bivariate regression and matrices]]
 * [[Lecture 08: Multiple regression]]
+* [[Lecture 09: PCA-Part-I]]
