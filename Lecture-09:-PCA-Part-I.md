@@ -7,8 +7,7 @@
 
 ## Slides
 
-* [PCAn](https://github.com/Bio723-class/Bio723-Spring2023/raw/main/slides/slides-multiple-regression.pdf)
-
+* [Principal Components Analysis](https://github.com/Bio723-class/Bio723-Spring2018/raw/master/slides/principal-components-analysis/slides-pca.pdf)
 
 ## In class activities
 
