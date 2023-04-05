@@ -17,7 +17,7 @@
 
 ## Assignment
 
-* [Assignment 07](https://bio723-class.github.io/Bio723-Spring2023/assignment-08.html)
+* [Assignment 08](https://bio723-class.github.io/Bio723-Spring2023/assignment-08.html)
 
 ## Readings
 
