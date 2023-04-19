@@ -28,3 +28,4 @@
 * [[Lecture 10: PCA-Part-II]]
 * [[Lecture 11: Canonical Variate Analysis]]
 * [[Lecture 12: Non-linear regression]]
+* [[Lecture 13: Clustering]]
