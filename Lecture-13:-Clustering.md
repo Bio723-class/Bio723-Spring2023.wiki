@@ -9,7 +9,7 @@
 
 ## Slides
 
-* [Hierarchical and K-means Clustering](https://github.com/Bio723-class/Bio723-lecture/raw/master/slides/slides-non-linear-regression.pdf)
+* [Hierarchical and K-means Clustering](https://raw.githubusercontent.com/Bio723-class/Bio723-Spring2023/main/slides/slides-clustering.pdf)
 
 
 ## In class activities
